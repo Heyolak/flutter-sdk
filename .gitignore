@@ -1,0 +1,11 @@
+.DS_Store
+.dart_tool/
+.flutter-plugins-dependencies
+.idea/
+*.iml
+.build/
+.swiftpm/
+build/
+pubspec.lock
+android/.gradle/
+android/local.properties

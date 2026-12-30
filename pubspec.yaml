@@ -1,0 +1,27 @@
+name: heyolak_flutter
+description: Heyolak for Flutter. Device sign-in, entitlements, offerings, push and analytics.
+version: 0.1.0
+homepage: https://docs.heyolak.app
+repository: https://github.com/heyolak/flutter-sdk
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: app.heyolak.flutter
+        pluginClass: HeyolakPlugin
+      ios:
+        pluginClass: HeyolakPlugin
